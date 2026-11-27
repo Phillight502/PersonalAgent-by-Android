@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PersonalAgent</string>
+    <string name="tab_conversation">对话</string>
+    <string name="tab_agenda">日程</string>
+    <string name="tab_memory">记忆</string>
+    <string name="tab_settings">设置</string>
+</resources>
